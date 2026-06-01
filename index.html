@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coursera 1440 Layout Draft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="top-header">
+        <nav class="audience-nav" aria-label="Audience">
+          <a class="audience-link audience-link--active" href="#"><span>For</span> Individuals</a>
+          <a class="audience-link" href="#"><span>For</span> Businesses</a>
+          <a class="audience-link" href="#"><span>For</span> Universities</a>
+          <a class="audience-link" href="#"><span>For</span> Governments</a>
+        </nav>
+
+        <div class="main-nav">
+          <a class="brand" href="#" aria-label="Coursera">Coursera</a>
+          <a class="nav-link nav-link--dropdown" href="#">Explore</a>
+          <a class="nav-link" href="#">Degrees</a>
+          <form class="search" role="search">
+            <label class="visually-hidden" for="course-search">Search courses</label>
+            <input id="course-search" type="search" placeholder="What do you want to learn?" />
+            <button type="submit" aria-label="Search"></button>
+          </form>
+          <a class="login-link" href="#">Log In</a>
+          <a class="join-outline" href="#">Join for Free</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="catalog-section catalog-section--intro">
+          <div class="container">
+            <h1>Explore Categories</h1>
+            <div class="category-chips" aria-label="Categories">
+              <a href="#">Arts and Humanities</a>
+              <a href="#">Business</a>
+              <a href="#">Computer Science</a>
+              <a href="#">Data Science</a>
+              <a href="#">Health</a>
+              <a href="#">Information Technology</a>
+              <a href="#">Language Learning</a>
+              <a href="#">Math and Logic</a>
+              <a href="#">Personal Development</a>
+              <a href="#">Physical Science and Engineering</a>
+              <a href="#">Social Sciences</a>
+            </div>
+
+            <div class="section-heading">
+              <h2>Most popular</h2>
+            </div>
+            <div class="tabs">
+              <button class="is-active">All</button>
+              <button>Business</button>
+              <button>Data Science</button>
+              <button>Information Technology</button>
+              <button>Computer Science</button>
+            </div>
+            <div class="course-grid course-grid--featured">
+              <article class="course-card">
+                <div class="course-card__image image-blue"></div>
+                <div class="badge-row">
+                  <span>Free Trial</span>
+                  <span>AI skills</span>
+                </div>
+                <div class="provider">
+                  <span class="provider__logo"></span>
+                  <span>Google</span>
+                </div>
+                <h3>Google Data Analytics</h3>
+                <p class="degree-note">Build toward a degree</p>
+                <p class="course-type">Professional Certificate</p>
+              </article>
+              <article class="course-card">
+                <div class="course-card__image image-green"></div>
+                <div class="badge-row"><span>Free Trial</span></div>
+                <div class="provider">
+                  <span class="provider__logo"></span>
+                  <span>Google</span>
+                </div>
+                <h3>Foundations: Data, Data, Everywhere</h3>
+                <p class="course-type">Course</p>
+              </article>
+              <article class="course-card">
+                <div class="course-card__image image-purple"></div>
+                <div class="badge-row"><span>Free Trial</span></div>
+                <div class="provider">
+                  <span class="provider__logo"></span>
+                  <span>University of Michigan</span>
+                </div>
+                <h3>Python for Everybody</h3>
+                <p class="degree-note">Build toward a degree</p>
+                <p class="course-type">Specialization</p>
+              </article>
+              <article class="course-card">
+                <div class="course-card__image image-orange"></div>
+                <div class="badge-row"><span>Free Trial</span></div>
+                <div class="provider">
+                  <span class="provider__logo"></span>
+                  <span>University of Michigan</span>
+                </div>
+                <h3>Programming for Everybody (Getting Started with Python)</h3>
+                <p class="course-type">Course</p>
+              </article>
+            </div>
+            <a class="show-more" href="#">Show 8 more</a>
+          </div>
+        </section>
+
+        <section class="roles-block container">
+          <div class="roles-copy">
+            <h2>Explore roles</h2>
+            <p>Grow in your career and get new skills with these premium courses on a 7-day free trial</p>
+            <a class="secondary-button" href="#">View all</a>
+          </div>
+          <div class="roles-content">
+            <div class="roles-tabs">
+              <button class="select-like">Level: Beginner</button>
+              <button class="is-active">Popular</button>
+              <button>Software Engineering &amp; IT</button>
+              <button>Business</button>
+              <button>Sales &amp; Marketing</button>
+              <button>Data Science &amp; Analytics</button>
+              <button>Healthcare</button>
+            </div>
+            <div class="role-card-grid">
+              <article class="role-card">
+                <div>
+                  <h3>Data Scientist</h3>
+                  <p>A Data Scientist analyzes large datasets to uncover insights, using statistics, machine learning, and visualization to inform business strategies.</p>
+                  <p><strong>$146,304</strong> median salary</p>
+                  <span>Offered by</span>
+                </div>
+                <div class="role-card__art"></div>
+              </article>
+              <article class="role-card">
+                <div>
+                  <h3>Machine Learning Engineer</h3>
+                  <p>A Machine Learning Engineer builds and optimizes algorithms that enable computers to learn from data, using large datasets and neural networks.</p>
+                  <p><strong>$169,700</strong> median salary</p>
+                  <span>Offered by</span>
+                </div>
+                <div class="role-card__art"></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="catalog-section">
+          <div class="container">
+            <div class="course-row">
+              <div class="row-header">
+                <h2>AI Basics for Everyone</h2>
+                <a class="show-more" href="#">Show 8 more</a>
+              </div>
+              <div class="course-grid">
+                <article class="course-card compact">
+                  <div class="course-card__image image-indigo"></div>
+                  <div class="badge-row"><span>New</span><span>Preview</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>AI CERTs</span></div>
+                  <h3>AI Essentials</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-blue"></div>
+                  <div class="badge-row"><span>Preview</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>DeepLearning.AI</span></div>
+                  <h3>AI For Everyone</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-green"></div>
+                  <div class="badge-row"><span>Preview</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>AI CERTs</span></div>
+                  <h3>AI For All</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-orange"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Khalifa University</span></div>
+                  <h3>AI for Executives: The Basics</h3>
+                  <p class="course-type">Course</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="course-row">
+              <div class="row-header">
+                <h2>Exploring the Future of AI: Creating Apps with Dall-E and GPT-4</h2>
+                <a class="show-more" href="#">Show 8 more</a>
+              </div>
+              <div class="course-grid">
+                <article class="course-card compact tall-title">
+                  <div class="course-card__image image-purple"></div>
+                  <div class="badge-row"><span>Preview</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Scrimba</span></div>
+                  <h3>Build AI Apps with ChatGPT, Dall-E, and GPT-4</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-blue"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Scrimba</span></div>
+                  <h3>Intro to Dall-E and GPT Vision</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact tall-title">
+                  <div class="course-card__image image-green"></div>
+                  <div class="badge-row"><span>New</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Packt</span></div>
+                  <h3>ChatGPT and DALL-E: Sell Your Creative Thinking with AI</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact tall-title">
+                  <div class="course-card__image image-orange"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Packt</span></div>
+                  <h3>Make Apps with ChatGPT and Generative AI</h3>
+                  <p class="course-type">Course</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="course-row">
+              <div class="row-header">
+                <h2>Your Path to Data Analytics: Google Certificate</h2>
+                <a class="show-more" href="#">Show 8 more</a>
+              </div>
+              <div class="course-grid">
+                <article class="course-card compact">
+                  <div class="course-card__image image-green"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google</span></div>
+                  <h3>Foundations: Data, Data, Everywhere</h3>
+                  <p class="course-type">Course</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-blue"></div>
+                  <div class="badge-row"><span>Free Trial</span><span>AI skills</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google Cloud</span></div>
+                  <h3>Google Cloud Data Analytics</h3>
+                  <p class="course-type">Professional Certificate</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-indigo"></div>
+                  <div class="badge-row"><span>Free Trial</span><span>AI skills</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google</span></div>
+                  <h3>Google Data Analytics</h3>
+                  <p class="degree-note">Build toward a degree</p>
+                  <p class="course-type">Professional Certificate</p>
+                </article>
+                <article class="course-card compact tall-title">
+                  <div class="course-card__image image-orange"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google</span></div>
+                  <h3>Google Data Analytics Capstone: Complete a Case Study</h3>
+                  <p class="course-type">Course</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="degree-section">
+          <div class="container">
+            <h2>Online degrees</h2>
+            <div class="tabs">
+              <button class="is-active">All degrees</button>
+              <button>Bachelors</button>
+              <button>Masters</button>
+              <button>Postgraduate</button>
+            </div>
+            <div class="course-grid course-grid--featured">
+              <article class="course-card">
+                <div class="course-card__image image-blue"></div>
+                <div class="provider"><span class="provider__logo"></span><span>University of Illinois Urbana-Champaign</span></div>
+                <h3>Master of Science in Management (iMSM)</h3>
+                <p class="degree-note">Earn a degree</p>
+                <p class="course-type">Degree</p>
+              </article>
+              <article class="course-card">
+                <div class="course-card__image image-green"></div>
+                <div class="provider"><span class="provider__logo"></span><span>University of Huddersfield</span></div>
+                <h3>MSc Management</h3>
+                <p class="degree-note">Earn a degree</p>
+                <p class="course-type">Degree</p>
+              </article>
+              <article class="course-card">
+                <div class="course-card__image image-purple"></div>
+                <div class="provider"><span class="provider__logo"></span><span>University of Colorado Boulder</span></div>
+                <h3>Master of Science in Computer Science</h3>
+                <p class="degree-note">Earn a degree</p>
+                <p class="course-type">Degree</p>
+              </article>
+              <article class="course-card">
+                <div class="course-card__image image-orange"></div>
+                <div class="provider"><span class="provider__logo"></span><span>University of Colorado Boulder</span></div>
+                <h3>Master of Science in Artificial Intelligence</h3>
+                <p class="degree-note">Earn a degree</p>
+                <p class="course-type">Degree</p>
+              </article>
+            </div>
+            <a class="show-more" href="#">Show 8 more</a>
+          </div>
+        </section>
+
+        <section class="promo-section">
+          <div class="container promo-grid">
+            <article class="promo-card promo-card--plus">
+              <div>
+                <p class="promo-brand">coursera plus</p>
+                <h2>Save on skills that make you shine with 40% off 3 months of Coursera Plus</h2>
+                <a href="#">Save on new skills</a>
+              </div>
+              <div class="promo-art"></div>
+            </article>
+            <article class="promo-card promo-card--business">
+              <div>
+                <p class="promo-brand">coursera for business</p>
+                <h2>Drive your business forward and empower your teams</h2>
+                <a href="#">Try Coursera for Business</a>
+              </div>
+              <div class="promo-art"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="catalog-section">
+          <div class="container">
+            <div class="course-row">
+              <div class="row-header">
+                <h2>Trending now</h2>
+                <a class="show-more" href="#">Show 8 more</a>
+              </div>
+              <div class="course-grid">
+                <article class="course-card compact tall-title">
+                  <div class="course-card__image image-blue"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google Cloud</span></div>
+                  <h3>Introduction to Generative AI Learning Path</h3>
+                  <p class="course-type">Specialization</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-indigo"></div>
+                  <div class="badge-row"><span>New</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google</span></div>
+                  <h3>Google AI</h3>
+                  <p class="course-type">Professional Certificate</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-green"></div>
+                  <div class="badge-row"><span>Free Trial</span><span>AI skills</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google</span></div>
+                  <h3>Google Data Analytics</h3>
+                  <p class="degree-note">Build toward a degree</p>
+                  <p class="course-type">Professional Certificate</p>
+                </article>
+                <article class="course-card compact">
+                  <div class="course-card__image image-orange"></div>
+                  <div class="badge-row"><span>Free Trial</span></div>
+                  <div class="provider"><span class="provider__logo"></span><span>Google Cloud</span></div>
+                  <h3>Introduction to Generative AI</h3>
+                  <p class="course-type">Course</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="skills-row">
+              <h2>In-demand skills</h2>
+              <div class="category-chips category-chips--skills">
+                <a href="#">Responsible AI</a>
+                <a href="#">AI literacy</a>
+                <a href="#">Google Gemini</a>
+                <a href="#">Machine Learning</a>
+                <a href="#">AI Enablement</a>
+                <a href="#">Generative AI</a>
+                <a href="#">Leadership and Management</a>
+                <a href="#">LLM Application</a>
+                <a class="plain-link" href="#">Show more</a>
+              </div>
+            </div>
+
+            <div class="course-row course-row--single">
+              <div class="row-header">
+                <h2>New releases</h2>
+              </div>
+              <article class="course-card compact tall-title">
+                <div class="course-card__image image-purple"></div>
+                <div class="badge-row"><span>New</span><span>Free Trial</span></div>
+                <div class="provider"><span class="provider__logo"></span><span>Board Infinity</span></div>
+                <h3>Prepare for CFA Level 1: Investment &amp; Financial Basics</h3>
+                <p class="course-type">Specialization</p>
+              </article>
+            </div>
+
+            <div class="partners">
+              <h2>Leading partners</h2>
+              <div class="partner-strip" aria-label="Partner logos">
+                <span>Google</span>
+                <span>IBM</span>
+                <span>Meta</span>
+                <span>Microsoft</span>
+                <span>Stanford</span>
+                <span>DeepLearning.AI</span>
+                <span>Illinois</span>
+                <span>Michigan</span>
+              </div>
+            </div>
+
+            <div class="faq-grid">
+              <section class="faq-panel" aria-labelledby="faq-title">
+                <h2 id="faq-title">Frequently asked questions</h2>
+                <details>
+                  <summary>What types of courses does Coursera offer?</summary>
+                </details>
+                <details>
+                  <summary>What are the benefits of taking courses on Coursera?</summary>
+                </details>
+                <details>
+                  <summary>Can I earn an accredited degree through Coursera?</summary>
+                </details>
+                <a href="#">Show all 7 frequently asked questions</a>
+              </section>
+              <aside class="more-questions">
+                <span aria-hidden="true">?</span>
+                <h2>More questions</h2>
+                <a href="#">Visit the learner help center</a>
+              </aside>
+            </div>
+
+            <p class="footnote">
+              1 Median salary and job opening data are sourced from Lightcast Job Postings Report.<br />
+              Content Creator, Machine Learning Engineer and Salesforce Development Representative (1/1/2024 - 12/31/2024). All other job roles (7/1/2024 - 7/1/2025).
+            </p>
+          </div>
+        </section>
+
+        <section class="join-band">
+          <h2>Join for free and get personalized recommendations, updates and offers.</h2>
+          <a href="#">Join for free</a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <section>
+            <h2>Skills</h2>
+            <a href="#">Accounting</a>
+            <a href="#">Artificial Intelligence (AI)</a>
+            <a href="#">Cybersecurity</a>
+            <a href="#">Data Analytics</a>
+            <a href="#">Digital Marketing</a>
+            <a href="#">Human Resources (HR)</a>
+            <a href="#">Microsoft Excel</a>
+            <a href="#">Project Management</a>
+            <a href="#">Python</a>
+            <a href="#">SQL</a>
+          </section>
+          <section>
+            <h2>Professional Certificates</h2>
+            <a href="#">Google AI Certificate</a>
+            <a href="#">Google Cybersecurity Certificate</a>
+            <a href="#">Google Data Analytics Certificate</a>
+            <a href="#">Google IT Support Certificate</a>
+            <a href="#">Google Project Management Certificate</a>
+            <a href="#">Google UX Design Certificate</a>
+            <a href="#">IBM AI Engineering Certificate</a>
+            <a href="#">IBM AI Product Manager Certificate</a>
+            <a href="#">IBM Data Science Certificate</a>
+            <a href="#">Intuit Academy Bookkeeping Certificate</a>
+          </section>
+          <section>
+            <h2>Courses &amp; Specializations</h2>
+            <a href="#">AI Essentials Specialization</a>
+            <a href="#">AI For Business Specialization</a>
+            <a href="#">AI For Everyone Course</a>
+            <a href="#">AI in Healthcare Specialization</a>
+            <a href="#">Deep Learning Specialization</a>
+            <a href="#">Excel Skills for Business Specialization</a>
+            <a href="#">Financial Markets Course</a>
+            <a href="#">Machine Learning Specialization</a>
+            <a href="#">Prompt Engineering for ChatGPT Course</a>
+            <a href="#">Python for Everybody Specialization</a>
+          </section>
+          <section>
+            <h2>Career Resources</h2>
+            <a href="#">Career Aptitude Test</a>
+            <a href="#">CAPM Certification Requirements</a>
+            <a href="#">CompTIA A+ Certification Requirements</a>
+            <a href="#">CompTIA Security+ Certification Requirements</a>
+            <a href="#">Essential IT Certifications</a>
+            <a href="#">High-Income Skills to Learn</a>
+            <a href="#">How to Learn Artificial Intelligence</a>
+            <a href="#">PMP Certification Requirements</a>
+            <a href="#">Popular Cybersecurity Certifications</a>
+            <a href="#">Share your Coursera learning story</a>
+          </section>
+          <section>
+            <h2>Coursera</h2>
+            <a href="#">About</a>
+            <a href="#">What We Offer</a>
+            <a href="#">Leadership</a>
+            <a href="#">Careers</a>
+            <a href="#">Catalog</a>
+            <a href="#">Coursera Plus</a>
+            <a href="#">Professional Certificates</a>
+            <a href="#">MasterTrack Certificates</a>
+            <a href="#">Degrees</a>
+            <a href="#">For Enterprise</a>
+            <a href="#">For Government</a>
+            <a href="#">For Campus</a>
+            <a href="#">Become a Partner</a>
+            <a href="#">Social Impact</a>
+            <a href="#">Free Courses</a>
+            <a href="#">Udemy</a>
+          </section>
+          <section>
+            <h2>Community</h2>
+            <a href="#">Learners</a>
+            <a href="#">Partners</a>
+            <a href="#">Beta Testers</a>
+            <a href="#">Blog</a>
+            <a href="#">The Coursera Podcast</a>
+            <a href="#">Tech Blog</a>
+          </section>
+          <section>
+            <h2>More</h2>
+            <a href="#">Press</a>
+            <a href="#">Investors</a>
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+            <a href="#">Help</a>
+            <a href="#">Accessibility</a>
+            <a href="#">Contact</a>
+            <a href="#">Articles</a>
+            <a href="#">Directory</a>
+            <a href="#">Affiliates</a>
+            <a href="#">Modern Slavery Statement</a>
+            <a href="#">Do Not Sell/Share</a>
+          </section>
+          <section class="app-links" aria-label="App links">
+            <span>App Store</span>
+            <span>Google Play</span>
+            <span class="cert">Certified</span>
+          </section>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Coursera Inc. All rights reserved.</p>
+          <div class="socials" aria-label="Social links">
+            <a href="#">f</a>
+            <a href="#">x</a>
+            <a href="#">in</a>
+            <a href="#">yt</a>
+            <a href="#">ig</a>
+            <a href="#">tk</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
